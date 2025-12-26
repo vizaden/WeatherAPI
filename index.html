@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="day">
+
+  <div class="app">
+    <input type="text" id="cityInput" placeholder="Search for cities" />
+
+    <div class="main">
+      <div class="current">
+        <h1 id="city">City</h1>
+        <p id="description">Weather</p>
+        <h2 id="temp">--°C</h2>
+        <img id="icon" />
+      </div>
+
+      <div class="details">
+        <div>Humidity: <span id="humidity">--%</span></div>
+      </div>
+
+      <button id="themeBtn">Toggle Day/Night</button>
+    </div>
+
+    <div class="forecast">
+      <h3>5-Day Forecast</h3>
+      <div id="forecastContainer"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
